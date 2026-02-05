@@ -30,9 +30,14 @@ int main() {
             cout << "Result: " << result << endl;
             break;
         case '/':
-            result = num1 / num2;  // No check for dividing by 0
+	  if (num1 == 0 && num2 == 0) {
+	    cout << "Error: Division by 0!" << endl;
+	  }
+          else {
+	    result = num1 / num2;  // No check for dividing by 0
             cout << "Result: " << result << endl;
-            break;
+	  }
+	    break;
         default:
             cout << "Invalid operation!" << endl;
             break;
